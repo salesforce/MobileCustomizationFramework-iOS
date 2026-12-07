@@ -34,8 +34,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MobileCustomizationFramework",
-            url: "https://github.com/salesforce/MobileCustomizationFramework-iOS/releases/download/6.5.53/MobileCustomizationFramework.xcframework.zip",
-            checksum: "31fe9578168bb264a393c655e3e3d0e683e7d5c3fdd1ba35a152f18fcf868bf4"
+            url: "https://github.com/salesforce/MobileCustomizationFramework-iOS/releases/download/6.5.56/MobileCustomizationFramework.xcframework.zip",
+            checksum: "a9f9e4d029854e759df597186b1eb798153351dfb684915a5c755869c032a5f2"
         ),
         .target(
             name: "MobileCustomizationFrameworkTarget",
@@ -53,8 +53,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "MobileCustomizationHXL",
-            url: "https://github.com/salesforce/MobileCustomizationFramework-iOS/releases/download/6.5.53/MobileCustomizationHXL.xcframework.zip",
-            checksum: "b6953588efe969813035854b8faef6cb26d92dde516de0467bf896174bd9ca1d"
+            url: "https://github.com/salesforce/MobileCustomizationFramework-iOS/releases/download/6.5.56/MobileCustomizationHXL.xcframework.zip",
+            checksum: "aca3b28cacfb968db598723d82bace5fb28fb28c90447eb55e0254c051e2b777"
         ),
         .target(
             name: "MobileCustomizationHXLTarget",
